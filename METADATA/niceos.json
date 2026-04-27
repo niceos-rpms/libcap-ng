@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:stevegrubb:libcap-ng:*:*:*:*:*:*:*:*",
+      "reason": "github stevegrubb/libcap-ng"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libcap-ng:libcap-ng:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-libs",
+      "swig"
+    ],
+    "Provides": [
+      "libcap-ng-utils = 0.8.5-1"
+    ],
+    "Requires": [
+      "libcap-ng = 0.8.5-1",
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libcap-ng@0.8.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f44dda74eaa85191acc265a723eaead888bc280731845d92cf0440d2751e3183",
+  "metadata_format": 2,
+  "package_dir": "libcap-ng",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libcap-ng.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v0.8.5.tar.gz",
+        "gost12": "580c165dae4c3d40fa54359f1e8bd46fa2dbee27d9df4599c7f4760e3f048fe5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v0.8.5.tar.gz",
+        "remote_url": "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.8.5.tar.gz",
+        "sha256": "e4be07fdd234f10b866433f224d183626003c65634ed0552b02e654a380244c2",
+        "size": 59265,
+        "token": "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.8.5.tar.gz",
+        "wanted": "v0.8.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.8.5-1",
+    "gost12": "ee9b332d563fc6f537f8a8150e45887829a7170d50db0d63f2eefc5bdaeeb445",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "libcap-ng",
+    "preprocessed_sha256": "a902d7e14c97d180274e2bc339959b98bc1976137ecf0be4187266990adb7f27",
+    "release": "1",
+    "sha256": "937832c6e5216028d154dd1231212083b2a4bb4db72322e60b8eeb97e82f1ec0",
+    "summary": "The libcap-ng library provides interfaces for working with Linux capabilities",
+    "url": "http://people.redhat.com/sgrubb/libcap-ng",
+    "version": "0.8.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "stevegrubb/libcap-ng"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "people.redhat.com"
+    ]
+  }
+}

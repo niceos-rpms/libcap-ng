@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://people.redhat.com/sgrubb/libcap-ng"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libcap-ng",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcap-ng"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.8.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "937832c6e5216028d154dd1231212083b2a4bb4db72322e60b8eeb97e82f1ec0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f44dda74eaa85191acc265a723eaead888bc280731845d92cf0440d2751e3183"
+        }
+      ],
+      "purl": "pkg:rpm/libcap-ng@0.8.5-1",
+      "type": "library",
+      "version": "0.8.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4be07fdd234f10b866433f224d183626003c65634ed0552b02e654a380244c2"
+        }
+      ],
+      "name": "v0.8.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.8.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v0.8.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://people.redhat.com/sgrubb/libcap-ng"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libcap-ng",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libcap-ng"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.8.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "937832c6e5216028d154dd1231212083b2a4bb4db72322e60b8eeb97e82f1ec0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f44dda74eaa85191acc265a723eaead888bc280731845d92cf0440d2751e3183"
+        }
+      ],
+      "purl": "pkg:rpm/libcap-ng@0.8.5-1",
+      "type": "library",
+      "version": "0.8.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

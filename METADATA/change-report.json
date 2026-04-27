@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libcap-ng",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.8.5-1",
+        "old": "0.8.5-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libcap-ng",
+        "old": "libcap-ng"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.8.5",
+        "old": "0.8.5"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "v0.8.5.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "937832c6e5216028d154dd1231212083b2a4bb4db72322e60b8eeb97e82f1ec0",
+      "exists_in_core": true,
+      "new_sha256": "937832c6e5216028d154dd1231212083b2a4bb4db72322e60b8eeb97e82f1ec0",
+      "old_lock_sha256": "937832c6e5216028d154dd1231212083b2a4bb4db72322e60b8eeb97e82f1ec0"
+    },
+    "spec_file": "libcap-ng.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libcap-ng",
+  "run_id": "20260427T175349Z"
+}
